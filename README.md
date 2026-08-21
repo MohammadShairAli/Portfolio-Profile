@@ -1,39 +1,67 @@
 # Mohammad Shair Ali
 
-AI Full-Stack Developer based in Lahore, Pakistan.
+## AI Full-Stack Developer
 
-Contact: shair2558@gmail.com | +92-322-4649734
+I build practical AI-powered products, scalable web platforms, and automation systems that turn business requirements into reliable digital solutions.
 
-I build AI-powered full-stack products with LLMs, chatbot systems, RAG features, automation workflows, Django REST APIs, and Next.js frontends.
+Based in Lahore, Pakistan, I have 2+ years of professional experience working across backend development, modern web applications, AI integrations, data workflows, and client-facing delivery. I am open to full-time opportunities, consulting engagements, and product collaborations.
 
-## Skills Summary
+## What I Can Deliver
 
-- Languages: Python, JavaScript, HTML, CSS
-- Frameworks: Django, Next.js, React, Tailwind CSS
-- Databases: SQLite, PostgreSQL
-- Tools and DevOps: Git, Redis, WebSockets, REST APIs, Stripe, cPanel, AI/LLM APIs
-- AI: Chatbot development, RAG, LLM applications, semantic search
-- Soft skills: Client communication, requirement gathering, problem-solving, adaptability
+- **AI-powered products:** LLM applications, chatbots, RAG workflows, semantic search, and intelligent automation
+- **Full-stack platforms:** Responsive user experiences backed by secure, scalable APIs
+- **Business automation:** Web scraping, data processing, Google integrations, and workflow optimization
+- **API and system integrations:** Payment gateways, third-party services, real-time features, and multi-platform integrations
+- **End-to-end execution:** Requirement gathering, solution design, development, deployment, and ongoing improvement
 
-## Experience
+## Selected Work
 
-- AI Full Stack Developer, BlenSpark: May 2024 - Present
-- Associate Software Developer, BlenSpark: Jul 2023 - May 2024
-- Python Developer, BlenSpark: Jun 2023 - Jul 2023
+- [**FStreet Social**](https://fstsocial.com/) - a real-time restaurant discovery and table-booking platform
+- [**Georgia Foreclosure Hub**](https://georgiaforeclosure.egtw.org/) - a property discovery and investment platform
+- [**Travel Multiverse**](https://travelmultiverse.com/) - an AI-powered travel discovery and booking experience
+- [**DineIn Platform**](https://dinein.pk/) - a SaaS platform for restaurant operations and management
+- **Amazon Data Extractor** - an e-commerce data collection and aggregation system
+- **BOL Analytics Platform** - a product-data collection and organization platform
+- **Google Sheets Automation** - automated data processing and business integration workflows
+- **Unified Integration Hub** - centralized management for multiple APIs and connected platforms
 
-## Selected CV Projects
+## Professional Experience
 
-- Georgia Foreclosure: House booking platform built with Django, React, JWT, PostgreSQL, and cPanel.
-- Travel Multiverse: Travel booking platform built with Django, Next.js, and third-party travel APIs.
-- Monolithic to MCP Conversion: Travel Multiverse architecture conversion using React, Django, MCP, and Google APIs.
-- RentItRight: Rental marketplace built with React, Django, Stripe, Google APIs, chatbot support, and semantic product search.
+### BlenSpark
 
-## Portfolio Projects
+**AI Full-Stack Developer - May 2025 to Present**
 
-The site keeps the broader portfolio project set, including FStreet Social, Georgia Foreclosure Hub, Travel Multiverse, DineIn Platform, Amazon Data Extractor, BOL Analytics Platform, Google Sheets Automation, and Unified Integration Hub.
+Building AI-enabled product features, Django REST APIs, Next.js interfaces, chatbots, RAG workflows, automation tools, and production integrations.
+
+**Associate Software Developer - July 2024 to May 2025**
+
+Developed Django backend services, mobile-first React interfaces, and web-scraping pipelines while collaborating across teams to deliver complete product features.
+
+**Python Developer Intern - June 2024 to July 2024**
+
+Worked with Python, Django, and web scraping to build a strong foundation in backend development and data acquisition.
+
+## Technical Expertise
+
+- **AI:** LLM applications, RAG, chatbots, semantic search, AI API integration
+- **Backend:** Python, Django, Django REST Framework, REST APIs, WebSockets
+- **Frontend:** JavaScript, TypeScript, React, Next.js, HTML, CSS, Tailwind CSS
+- **Data:** PostgreSQL, MySQL, SQLite, Redis, data extraction and processing
+- **Delivery:** Git, Docker, Stripe, Google APIs, cPanel, third-party integrations
 
 ## Education
 
-University of Management and Technology (UMT), Lahore, Pakistan
+**Bachelor of Science in Computer Science**
 
-BS in Computer Science | CGPA: 3.37 | Nov 2021 - Jun 2025
+University of Management and Technology (UMT), Lahore
+
+CGPA: 3.37 - November 2021 to June 2025
+
+## Let's Connect
+
+I welcome conversations with hiring teams, founders, consultants, and organizations looking for help with AI products, full-stack platforms, automation, or integrations.
+
+- **Email:** [shair2558@gmail.com](mailto:shair2558@gmail.com)
+- **Phone:** [+92 322 4649734](tel:+923224649734)
+- **LinkedIn:** [linkedin.com/in/malikshair](https://www.linkedin.com/in/malikshair/)
+- **GitHub:** [github.com/MohammadShairAli](https://github.com/MohammadShairAli)
