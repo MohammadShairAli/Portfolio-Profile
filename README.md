@@ -63,5 +63,6 @@ I welcome conversations with hiring teams, founders, consultants, and organizati
 
 - **Email:** [shair2558@gmail.com](mailto:shair2558@gmail.com)
 - **Phone:** [+92 322 4649734](tel:+923224649734)
-- **LinkedIn:** [linkedin.com/in/malikshair](https://www.linkedin.com/in/malikshair/)
+- **LinkedIn:** [linkedin.com/in/mohammadshairali](https://www.linkedin.com/in/mohammadshairali/)
 - **GitHub:** [github.com/MohammadShairAli](https://github.com/MohammadShairAli)
+- **Portfolio:** [mohammadshairali.vercel.app](https://mohammadshairali.vercel.app)
